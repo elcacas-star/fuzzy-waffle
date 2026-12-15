@@ -33,8 +33,8 @@ def run_agent(user_message: str) -> None:
     print(f"User: {user_message}\n")
 
     runner = client.beta.messages.tool_runner(
-        model="claude-opus-4-7",
-        max_tokens=1024,
+        model="claude-opus-5-5",
+        max_tokens=16000,
         tools=[get_weather, calculate],
         messages=[{"role": "user", "content": user_message}],
     )
